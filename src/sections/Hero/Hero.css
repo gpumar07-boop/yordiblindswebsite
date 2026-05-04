@@ -1,0 +1,177 @@
+.hero {
+    background: #f8f3ec;
+    color: #111111;
+    overflow: hidden;
+}
+
+.hero-nav {
+    display: none;
+}
+
+.hero-main {
+    width: 100%;
+    min-height: 720px;
+    display: flex;
+    align-items: center;
+    position: relative;
+    background-image:
+        linear-gradient(90deg,
+            rgba(248, 243, 236, 1) 0%,
+            rgba(248, 243, 236, 0.9) 34%,
+            rgba(248, 243, 236, 0.82) 50%,
+            rgba(248, 243, 236, 0.28) 68%,
+            rgba(248, 243, 236, 0) 100%),
+        url("/hero-yordi-blinds.png");
+    background-size: cover;
+    background-position: 70% center;
+    filter: brightness(0.9) contrast(1.1);
+}
+
+.hero-text {
+    width: min(92%, 1280px);
+    margin: 0 auto;
+    padding: 80px 0 70px;
+    position: relative;
+    z-index: 2;
+}
+
+.hero-text>* {
+    max-width: 620px;
+}
+
+.eyebrow {
+    color: #b88a4a;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    font-weight: 800;
+    font-size: 15px;
+    margin-bottom: 24px;
+}
+
+.hero-text h1 {
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: clamp(44px, 5vw, 72px);
+    line-height: 1.05;
+    margin: 0 0 24px;
+    font-weight: 500;
+    letter-spacing: -2px;
+}
+
+.hero-text h1::after {
+    content: "";
+    display: block;
+    width: 86px;
+    height: 2px;
+    background: #b88a4a;
+    margin-top: 26px;
+}
+
+.hero-subtitle {
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: clamp(18px, 1.5vw, 22px);
+    line-height: 1.35;
+    color: #1d1d1d;
+    max-width: 470px;
+    margin-bottom: 34px;
+}
+
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px;
+    margin-bottom: 56px;
+}
+
+.primary-btn,
+.secondary-btn {
+    min-width: 200px;
+    height: 56px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 3px;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-weight: 800;
+    letter-spacing: 1px;
+    font-size: 14px;
+}
+
+.primary-btn {
+    background: #111;
+    color: white;
+}
+
+.secondary-btn {
+    border: 1.5px solid #b88a4a;
+    color: #111;
+    background: rgba(255, 255, 255, 0.5);
+}
+
+.hero-features {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(110px, 1fr));
+    gap: 24px;
+    max-width: 650px;
+}
+
+.hero-features span {
+    color: #b88a4a;
+    font-size: 30px;
+    display: block;
+    margin-bottom: 14px;
+}
+
+.hero-features strong {
+    display: block;
+    text-transform: uppercase;
+    font-size: 13px;
+    letter-spacing: 0.7px;
+    line-height: 1.25;
+    margin-bottom: 8px;
+    color: #111;
+}
+
+.hero-features p {
+    color: #5d5d5d;
+    font-size: 15px;
+    margin: 0;
+}
+
+.hero-image {
+    display: none;
+}
+
+@media (max-width: 1050px) {
+    .hero-main {
+        min-height: auto;
+        background-image:
+            linear-gradient(90deg, rgba(248, 243, 236, 0.96), rgba(248, 243, 236, 0.82)),
+            url("/hero-yordi-blinds.png");
+        background-position: center;
+        filter: none;
+    }
+
+    .hero-text {
+        width: min(90%, 720px);
+        padding: 72px 0 52px;
+    }
+
+    .hero-text h1 {
+        font-size: 44px;
+    }
+
+    .hero-subtitle {
+        font-size: 20px;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        max-width: 280px;
+    }
+
+    .hero-features {
+        grid-template-columns: 1fr;
+        gap: 22px;
+    }
+}

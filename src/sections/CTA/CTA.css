@@ -1,0 +1,130 @@
+.cta-section {
+    background: #111111;
+    padding: 96px 0;
+    color: #ffffff;
+}
+
+.cta-container {
+    width: min(92%, 1280px);
+    margin: 0 auto;
+}
+
+.cta-box {
+    position: relative;
+    padding: 64px 56px;
+    border: 1px solid rgba(184, 138, 74, 0.35);
+    background:
+        linear-gradient(0deg, rgba(0, 0, 0, 0.65), rgba(0, 0, 0, 0.65)),
+        url('/hero-yordi-blinds.png');
+    background-size: cover;
+    background-position: center;
+    overflow: hidden;
+    transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+.cta-box:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 24px 55px rgba(0, 0, 0, 0.35);
+}
+
+.cta-box::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 4px;
+    background: #b88a4a;
+    transition: height 0.25s ease;
+}
+
+.cta-box:hover::before {
+    height: 7px;
+}
+
+.cta-eyebrow {
+    color: #b88a4a;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    font-weight: 800;
+    font-size: 14px;
+    margin-bottom: 18px;
+}
+
+.cta-box h2 {
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: clamp(40px, 4.5vw, 64px);
+    line-height: 1.05;
+    font-weight: 500;
+    letter-spacing: -1.5px;
+    margin: 0 0 18px;
+}
+
+.cta-text {
+    max-width: 640px;
+    font-size: 18px;
+    line-height: 1.6;
+    color: rgba(255, 255, 255, 0.85);
+    margin-bottom: 36px;
+}
+
+.cta-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px;
+}
+
+.cta-section .primary-btn,
+.cta-section .secondary-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 220px;
+    height: 60px;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-size: 14px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    transition: transform 0.25s ease, background 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.cta-section .primary-btn {
+    background: #b88a4a;
+    color: #111111;
+    box-shadow: 0 8px 20px rgba(184, 138, 74, 0.22);
+}
+
+.cta-section .primary-btn:hover {
+    background: #ffffff;
+    transform: translateY(-4px) scale(1.03);
+    box-shadow: 0 14px 30px rgba(255, 255, 255, 0.18);
+}
+
+.cta-section .secondary-btn {
+    border: 1.5px solid #ffffff;
+    color: #ffffff;
+    background: rgba(255, 255, 255, 0.05);
+}
+
+.cta-section .secondary-btn:hover {
+    background: #b88a4a;
+    border-color: #b88a4a;
+    transform: translateY(-4px) scale(1.03);
+    box-shadow: 0 14px 30px rgba(184, 138, 74, 0.2);
+}
+
+@media (max-width: 800px) {
+    .cta-box {
+        padding: 48px 28px;
+    }
+
+    .cta-box h2 {
+        font-size: 38px;
+    }
+
+    .cta-buttons {
+        flex-direction: column;
+        max-width: 300px;
+    }
+}
